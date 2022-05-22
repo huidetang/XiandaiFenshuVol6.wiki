@@ -9,6 +9,6 @@
 
 ## GitHub内
 
-- [問題があるときはここに](https://github.com/huidetang/XiandaiFenshuVol5/issues)
-- [議論するときはここで](https://github.com/huidetang/XiandaiFenshuVol5/discussions)
-- [進捗管理用かんばん](https://github.com/huidetang/XiandaiFenshuVol5/projects/1)
+- [問題があるときはここに](https://github.com/huidetang/XiandaiFenshuVol6/issues)
+- [議論するときはここで](https://github.com/huidetang/XiandaiFenshuVol6/discussions)
+- [進捗管理用かんばん](https://github.com/huidetang/XiandaiFenshuVol6/projects/1)

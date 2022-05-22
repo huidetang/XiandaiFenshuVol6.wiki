@@ -4,7 +4,8 @@
 
 ## GitHub外
 
-- [主筆のWebsite](https://huideyeren.info/)
+- [主筆のnote](https://note.com/iosif)
+- [主筆の旧Website](https://huideyeren.info/)
 - [恢徳堂Slack](https://kaitokudo.slack.com/)
 
 ## GitHub内
